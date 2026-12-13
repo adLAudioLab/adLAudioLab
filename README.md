@@ -1,4 +1,3 @@
-
 # adLAudioLab
 
 ### Independent Audio Software & Creative Music Tools
@@ -18,8 +17,28 @@ Created by a musician for musicians, adLAudioLab combines vintage sound aestheti
 ## Available Software
 
 | Project | Description |
-| :--- | :--- |
+|---|---|
 | [adLSpaceDubEcho](https://github.com/adLAudioLab/adLSpaceDubEcho) | Dub-inspired echo and sound processing |
+
+## Upcoming Software
+
+### adLLyra8
+
+*Faithful recreation of Mike Moreno's LIRA-8*
+
+A native C++ / JUCE port of the original LIRA-8 Pure Data instrument, with a graphical interface inspired by the SOMA LYRA-8 hardware.
+
+- Eight-voice synthesis architecture
+- Native C++ audio engine
+- No Pure Data or Camomile runtime required
+- Windows and Linux x64
+- VST3, CLAP, LV2 and Standalone
+- Numerical equivalence validated under documented test conditions
+
+**Current version:** V0.1.3  
+**Status:** Private preview — Public release pending.
+
+Original instrument: [Mike Moreno — LIRA-8](https://github.com/MikeMorenoDSP/LIRA-8).
 
 ## Research & Development
 
@@ -31,7 +50,7 @@ More projects will be published here as they become available.
 
 My software is freely available. If you enjoy my work and would like to support future developments, you can make a small voluntary contribution.
 
-[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/adlaudiolab)
+[Support me on Ko-fi](https://ko-fi.com/adlaudiolab)
 
 Every contribution is appreciated.
 
