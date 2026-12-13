@@ -12,8 +12,6 @@ Created by a musician for musicians, adLAudioLab combines vintage sound aestheti
 
 #### [adLSpaceDubEcho](https://github.com/adLAudioLab/adLSpaceDubEcho)
 
-[![Latest release](https://img.shields.io/github/v/release/adLAudioLab/adLSpaceDubEcho)](https://github.com/adLAudioLab/adLSpaceDubEcho/releases/latest)
-
 *Dub-inspired echo and sound processing*
 
 An audio effect inspired by vintage echo units and traditional dub production techniques.
@@ -28,22 +26,13 @@ An audio effect inspired by vintage echo units and traditional dub production te
 
 #### [adLEuclideanDevice](https://github.com/adLAudioLab/adLEuclideanDevice)
 
-[![Latest release](https://img.shields.io/github/v/release/adLAudioLab/adLEuclideanDevice)](https://github.com/adLAudioLab/adLEuclideanDevice/releases/latest)
-
 *Euclidean MIDI sequencer and harmonic composition tool*
 
 A four-track MIDI sequencer combining Euclidean rhythms, melodic sequences and harmonic composition.
 
-- Four independent tracks
-- DRUM, NOTE and CHORD modes
-- Up to 32 rhythmic steps per track
-- Up to 16 melodic or chord positions per track
-- Harmonic sequencing and contextual chord suggestions
-- Arpeggiation, strumming and rhythmic variations
+
 - Windows x64: VST3, CLAP and LV2
 - GNU AGPL v3
-
-[![adLEuclideanDevice interface](https://raw.githubusercontent.com/adLAudioLab/adLEuclideanDevice/main/docs/images/Main.png)](https://github.com/adLAudioLab/adLEuclideanDevice)
 
 [Download latest release](https://github.com/adLAudioLab/adLEuclideanDevice/releases/latest) · [All releases](https://github.com/adLAudioLab/adLEuclideanDevice/releases)
 
