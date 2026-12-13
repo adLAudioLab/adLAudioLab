@@ -16,9 +16,36 @@ Created by a musician for musicians, adLAudioLab combines vintage sound aestheti
 
 ## Available Software
 
-| Project | Description |
-|---|---|
-| [adLSpaceDubEcho](https://github.com/adLAudioLab/adLSpaceDubEcho) | Dub-inspired echo and sound processing |
+### adLSpaceDubEcho
+
+*Dub-inspired echo and sound processing*
+
+An audio effect inspired by vintage echo units and traditional dub production techniques.
+
+- Windows and Linux x64
+- VST3, CLAP and Standalone
+- GNU AGPL v3
+
+[Source code](https://github.com/adLAudioLab/adLSpaceDubEcho) · [Downloads](https://github.com/adLAudioLab/adLSpaceDubEcho/releases)
+
+### adLEuclideanDevice
+
+*Euclidean MIDI sequencer and harmonic composition tool*
+
+A four-track MIDI sequencer combining Euclidean rhythms, melodic sequences and harmonic composition.
+
+- Four independent tracks
+- DRUM, NOTE and CHORD modes
+- Up to 32 rhythmic steps per track
+- Up to 16 melodic or chord positions per track
+- Harmonic sequencing and contextual chord suggestions
+- Arpeggiation, strumming and rhythmic variations
+- Windows x64: VST3, CLAP and LV2
+- GNU AGPL v3
+
+**Current release:** V0.4.53
+
+[Source code](https://github.com/adLAudioLab/adLEuclideanDevice) · [Downloads](https://github.com/adLAudioLab/adLEuclideanDevice/releases)
 
 ## Upcoming Software
 
@@ -35,7 +62,8 @@ A native C++ / JUCE port of the original LIRA-8 Pure Data instrument, with a gra
 - VST3, CLAP, LV2 and Standalone
 - Numerical equivalence validated under documented test conditions
 
-**Current version:** V0.1.3  
+**Current version:** V0.1.3
+
 **Status:** Private preview — Public release pending.
 
 Original instrument: [Mike Moreno — LIRA-8](https://github.com/MikeMorenoDSP/LIRA-8).
