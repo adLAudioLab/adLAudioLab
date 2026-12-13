@@ -34,16 +34,9 @@ An audio effect inspired by vintage echo units and traditional dub production te
 
 A four-track MIDI sequencer combining Euclidean rhythms, melodic sequences and harmonic composition.
 
-- Four independent tracks
-- DRUM, NOTE and CHORD modes
-- Up to 32 rhythmic steps per track
-- Up to 16 melodic or chord positions per track
-- Harmonic sequencing and contextual chord suggestions
-- Arpeggiation, strumming and rhythmic variations
+
 - Windows x64: VST3, CLAP and LV2
 - GNU AGPL v3
-
-[![adLEuclideanDevice interface](https://raw.githubusercontent.com/adLAudioLab/adLEuclideanDevice/main/docs/images/Main.png)](https://github.com/adLAudioLab/adLEuclideanDevice)
 
 [Download latest release](https://github.com/adLAudioLab/adLEuclideanDevice/releases/latest) · [All releases](https://github.com/adLAudioLab/adLEuclideanDevice/releases)
 
