@@ -28,6 +28,8 @@ An audio effect inspired by vintage echo units and traditional dub production te
 
 [Download latest release](https://github.com/adLAudioLab/adLSpaceDubEcho/releases/latest) · [All releases](https://github.com/adLAudioLab/adLSpaceDubEcho/releases)
 
+---
+
 ### [adLEuclideanDevice](https://github.com/adLAudioLab/adLEuclideanDevice)
 
 *Euclidean MIDI sequencer and harmonic composition tool*
@@ -39,6 +41,24 @@ A four-track MIDI sequencer combining Euclidean rhythms, melodic sequences and h
 - GNU AGPL v3
 
 [Download latest release](https://github.com/adLAudioLab/adLEuclideanDevice/releases/latest) · [All releases](https://github.com/adLAudioLab/adLEuclideanDevice/releases)
+
+---
+
+### [adLAkaiLPD8](https://github.com/adLAudioLab/adLAkaiLPD8)
+
+Lightweight, portable MIDI preset editor for the Akai LPD8. Configure pads, knobs and hardware programs, with native MIDI communication and backup/restore support.
+
+**Windows x64 · Standalone · Open Source · AGPL v3**
+
+[Download latest version](https://github.com/adLAudioLab/adLAkaiLPD8/releases/latest)
+
+### [adLAkaiMIDImix](https://github.com/adLAudioLab/adLAkaiMIDImix)
+
+Lightweight, portable MIDI preset editor for the Akai MIDImix. Configure knobs, faders and buttons, with native MIDI communication, LED testing and backup/restore support.
+
+**Windows x64 · Standalone · Open Source · AGPL v3**
+
+[Download latest version](https://github.com/adLAudioLab/adLAkaiMIDImix/releases/latest)
 
 ## Upcoming Software
 
