@@ -42,7 +42,7 @@ A four-track MIDI sequencer combining Euclidean rhythms, melodic sequences and h
 
 [Download latest release](https://github.com/adLAudioLab/adLEuclideanDevice/releases/latest) · [All releases](https://github.com/adLAudioLab/adLEuclideanDevice/releases)
 
----
+
 ## Akai Midi Interface Tools
 
 ### [adLAkaiLPD8](https://github.com/adLAudioLab/adLAkaiLPD8)
